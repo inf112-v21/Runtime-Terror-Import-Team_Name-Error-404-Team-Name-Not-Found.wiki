@@ -1,3 +1,3 @@
-Welcome to the Runtime-Terror-Import-Team_Name-Error-404-Team-Name-Not-Found wiki!
+Welcome to the Runtime-Terror-Import-Team_Name-Error-404-Team-Name-Not-Found project wiki!
 
-Take a look at [[01]]
+Here you will find transcripts and other relevant documentation for our project!
